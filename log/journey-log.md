@@ -4,6 +4,7 @@ Newest first.
 
 | Date | What happened |
 |---|---|
+| 18 Dec 2026 | Finished Module 3 (lessons 17–28): preparing data and people before a Copilot rollout. |
 | 18 Dec 2026 | Finished Module 2 of the Copilot course (lessons 12–16): app Copilots, agents, responsible use. |
 | 18 Dec 2026 | Improved the capture system: copy each course page as Markdown with the PageMarkdown extension instead of screenshots. Faster, and it captures the whole page. |
 | 18 Dec 2026 | Created this repo. Finished Part 1 of the Digital Norway Copilot course (lessons 1–11). |
