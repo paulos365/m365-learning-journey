@@ -4,6 +4,7 @@ Newest first.
 
 | Date | What happened |
 |---|---|
+| 18 Dec 2026 | Published a shareable [English summary of the course](../outputs/copilot-for-leaders-course-summary.md) for non-Norwegian speakers. |
 | 18 Dec 2026 | **Completed the Digital Norway Copilot course (42/42)** in two days, using AI as translator. |
 | 18 Dec 2026 | Finished Module 4 (lessons 29–34): pilots, training plans, getting everyone involved. |
 | 18 Dec 2026 | Finished Module 3 (lessons 17–28): preparing data and people before a Copilot rollout. |
