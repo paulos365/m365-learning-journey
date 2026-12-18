@@ -17,12 +17,26 @@ Built: 17 Dec 2026. Cost: free (BI Microsoft 365 account + browser).
 ```
 
 1. **Split the screen.** Course on the left, Copilot Chat (m365.cloud.microsoft/chat, signed in with BI) on the right, in two browser windows (Win + Left / Win + Right). Any browser works; Brave may need Shields off for Microsoft sign-in.
-2. **Capture.** At the end of each section, copy the text, or take a screenshot of a slide with Win+Shift+S.
+2. **Capture.** At the end of each section, use the PageMarkdown browser extension to copy the page as Markdown (see "My improvement" below). Use a screenshot (Win+Shift+S) only for images or slides that have no text.
 3. **Translate and summarise.** Paste it into Copilot Chat with the saved prompt below.
 4. **Write it down.** Paste Copilot's output into the module note, then fill in the "My thinking" part myself.
 5. **Check.** Spot-check one translation per module against the original. Note any mistakes Copilot made.
 
 Video with Norwegian audio: turn on the browser's live captions and translate them, or pause and screenshot the slide.
+
+## My improvement: copy the page as Markdown, not as screenshots
+
+The usual approach is to screenshot each page and paste the screenshot into Copilot. I found that too slow, and screenshots miss text that is hidden or folded away on the page.
+
+LLMs work best with clean text, so I installed the **PageMarkdown** extension (from the Chrome Web Store, which also works in Brave). For each lesson I copy the page as Markdown with the extension and paste it straight into Copilot Chat.
+
+| | Screenshots | Page as Markdown |
+|---|---|---|
+| Speed | One capture per screen, then upload | One click per page |
+| Completeness | Only what is visible | The whole page, including expandable and embedded text |
+| Accuracy | Depends on reading text from an image | Exact source text |
+
+Lesson: before automating a task, check what format the AI actually needs. Here it needed text, not pictures.
 
 ## Saved prompt for Copilot Chat
 
