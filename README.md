@@ -15,7 +15,7 @@ My public learning record as I build practical skills in **Microsoft 365, Copilo
 | [`log/`](log/) | A short dated log of the journey |
 
 ## Learning path (first phase)
-1. Microsoft 365 Copilot fundamentals ([Digital Norway course](courses/digital-norway-copilot/), in progress)
+1. Microsoft 365 Copilot fundamentals ([Digital Norway course](courses/digital-norway-copilot/), completed)
 2. SharePoint as a knowledge foundation
 3. Power Automate: first tested workflow
 4. Copilot Studio and AI agents
